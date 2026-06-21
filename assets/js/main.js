@@ -22,6 +22,10 @@
     "a11y.skip": { ar: "تخطَّ إلى المحتوى", en: "Skip to content" },
     "brand.line1": { ar: "المنتدى العالمي لسلاسل التوريد", en: "Global Supply Chain Forum" },
     "brand.line2": { ar: "الرياض · ٢٠٢٦ · النسخة الثانية", en: "Riyadh · 2026 · 2nd Edition" },
+    "brand.convene": {
+      ar: "بتنظيم الهيئة العامة للموانئ (موانئ) بالشراكة مع أونكتاد للتجارة والتنمية",
+      en: "Convened by the General Authority for Ports (Mawani) in partnership with UN Trade and Development (UNCTAD)"
+    },
 
     "nav.about": { ar: "عن المنتدى", en: "About" },
     "nav.programme": { ar: "البرنامج", en: "Programme" },
